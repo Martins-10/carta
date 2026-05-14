@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta para ++</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#090909;
+    overflow:auto;
+    min-height:100vh;
+    font-family:Arial, sans-serif;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:40px 20px;
+}
+
+/* CORAÇÃO */
+
+#heart{
+    position:relative;
+    width:900px;
+    height:850px;
+    margin-bottom:40px;
+}
+
+/* TEXTO DO CORAÇÃO */
+
+.word{
+    position:absolute;
+
+    color:#fff0f7;
+
+    font-size:18px;
+    font-weight:bold;
+    white-space:nowrap;
+
+    text-shadow:
+        0 0 5px #ffb3d9,
+        0 0 10px #ffb3d9,
+        0 0 20px #ffb3d9,
+        0 0 40px #ffb3d9,
+        0 0 80px #ffcce6,
+        0 0 120px #ffe6f2;
+
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        opacity:0.55;
+        transform:scale(1);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.04);
+    }
+}
+
+/* CARTA */
+
+.letter{
+
+    width:90%;
+    max-width:850px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    color:#f5f5f5;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+    box-shadow:
+        0 0 20px rgba(255,105,180,0.2),
+        0 0 50px rgba(255,105,180,0.08);
+
+    margin-top:-120px;
+}
+
+/* TITULO */
+
+.letter h1{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    color:#ffd6eb;
+
+    font-size:42px;
+
+    text-shadow:
+        0 0 10px #ff9ec9,
+        0 0 30px #ff9ec9;
+}
+
+/* BOTÃO SPOTIFY */
+
+.spotify{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.spotify a{
+
+    text-decoration:none;
+
+    background:#ff5ca8;
+
+    color:white;
+
+    padding:18px 35px;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+    box-shadow:
+        0 0 15px #ff5ca8,
+        0 0 40px #ff5ca8;
+}
+
+.spotify a:hover{
+
+    transform:scale(1.08);
+
+    background:#ff7aba;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    #heart{
+        transform:scale(0.65);
+        margin-top:-120px;
+        margin-bottom:-120px;
+    }
+
+    .letter{
+        padding:25px;
+        font-size:16px;
+    }
+
+    .letter h1{
+        font-size:30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CORAÇÃO -->
+
+<div id="heart"></div>
+
+<!-- CARTA -->
+
+<div class="letter">
+
+<h1>Carta aberta para a ++</h1>
+
+<p>
+De desculpas, perdão ao vacilo, alguma coisa que funcione pelo menos para volta a fala comigo igual antes e me alertar onde errei para não acontecer mais.
+</p>
+
+<p>
+Eu fiquei lendo e relendo nossas conversas tentando entender em qual momento eu fui menino, onde vacilei contigo ou fiz algo que te afastou. E sinceramente? Eu ainda estou tentando entender.
+</p>
+
+<p>
+Estou literalmente igual o episódio do Chaves:
+</p>
+
+<p>
+“Lá vem o cão arrependido, com suas orelhas tão fartas, com seu osso roído e com o rabo entre as patas…”
+</p>
+
+<p>
+Modo sério…
+</p>
+
+<p>
+Trocar ideia contigo virou parte da minha rotina. Falar contigo, compartilhar o dia, ouvir você, admirar, mandar algo que me lembrava você… e isso acontece o tempo todo pra ser sincero.
+</p>
+
+<p>
+Pode parece pequenas coisas, mas quando está gostando de alguém, isso faz falta. Muita falta.
+</p>
+
+<p>
+Apenas peço que por favor seja sincera do fundo de seu coração, me dê ao menos um sinal, sou teimoso.
+</p>
+
+<p>
+Provavelmente vou continuar tentando, mesmo parecendo idiota ou passando vergonha, porque a verdade é que… eu realmente quero você, garota..
+</p>
+
+<p>
+Mas se me deixa claro que é melhor parar, também prometo respeitar seu espaço, que é melhor parar, eu paro.
+</p>
+
+<p>
+Mesmo indo contra meu orgulho e contra as raízes dos meus ancestrais que ensinaram a lutar até o fim.
+</p>
+
+<p>
+Não vou mais te encher.
+</p>
+
+<p>
+Mesmo sendo uma promessa que eu não garanto cumprir totalmente.
+</p>
+
+<p>
+Se pá é isso, por favor tenha compaixão desse rapazinho.
+</p>
+
+<div class="spotify">
+
+<a href="https://open.spotify.com/intl-pt/track/0PDevveUaHwHXa4UD08VD3?si=002bed2c75414c7a"
+target="_blank">
+
+ Se dê ouça, tem que aproveitar...
+
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+const heart = document.getElementById("heart");
+
+/*
+ Quanto menor o número,
+ mais textos aparecem
+*/
+for(let t = 0; t < Math.PI * 2; t += 0.09){
+
+    // Fórmula do coração
+    let x = 16 * Math.pow(Math.sin(t), 3);
+
+    let y =
+        13 * Math.cos(t)
+        - 5 * Math.cos(2*t)
+        - 2 * Math.cos(3*t)
+        - Math.cos(4*t);
+
+    // Escala
+    x *= 22;
+    y *= 22;
+
+    // Cria texto
+    const word = document.createElement("div");
+
+    word.className = "word";
+
+    word.innerHTML = "I miss you";
+
+    // Centralização
+    word.style.left = (x + 360) + "px";
+
+    word.style.top = (-y + 320) + "px";
+
+    // Opacidade aleatória
+    word.style.opacity =
+        (Math.random() * 0.5 + 0.4);
+
+    // Delay aleatório
+    word.style.animationDelay =
+        (Math.random() * 2) + "s";
+
+    heart.appendChild(word);
+}
+
+</script>
+
+</body>
+</html>
